@@ -1,0 +1,12 @@
+VCD info: dumpfile dump.vcd opened for output.
+[GECTI] t= 2 ns | rst=1 en=0 jump_en=0 jump_addr= 0 | pc= 0 (beklenen  0) | Asenkron reset
+[GECTI] t=16 ns | rst=0 en=1 jump_en=0 jump_addr= 0 | pc= 1 (beklenen  1) | Ardisil artis
+[GECTI] t=26 ns | rst=0 en=1 jump_en=0 jump_addr= 0 | pc= 2 (beklenen  2) | Ardisil artis
+[GECTI] t=36 ns | rst=0 en=1 jump_en=0 jump_addr= 0 | pc= 3 (beklenen  3) | Ardisil artis
+[GECTI] t=46 ns | rst=0 en=0 jump_en=0 jump_addr= 0 | pc= 3 (beklenen  3) | Duraklatma (en=0)
+[GECTI] t=56 ns | rst=0 en=0 jump_en=0 jump_addr= 0 | pc= 3 (beklenen  3) | Duraklatma (en=0)
+[GECTI] t=66 ns | rst=0 en=1 jump_en=1 jump_addr=20 | pc=20 (beklenen 20) | Atlama (jump -> 20)
+[GECTI] t=76 ns | rst=0 en=1 jump_en=0 jump_addr=20 | pc=21 (beklenen 21) | Yeni adresten artis
+[GECTI] t=86 ns | rst=0 en=1 jump_en=0 jump_addr=20 | pc=22 (beklenen 22) | Yeni adresten artis
+SONUC: TUM TESTLER BASARILI
+testbench.sv:71: $finish called at 90 (1ns)
